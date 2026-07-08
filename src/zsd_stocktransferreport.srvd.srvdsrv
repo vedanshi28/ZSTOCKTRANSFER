@@ -1,0 +1,8 @@
+@EndUserText.label: 'Service Defination For Stock Transfer'
+define service ZSD_StockTransferReport {
+  expose ZCDS_StockTransferReport;
+  expose ZC_STK_TFR_HDR           as StockTransferHeader;
+  expose ZC_STK_TFR_ITM           as StockTransferItem;
+  expose ZI_PURCHREQ              as PurchaseRequisitionVh;
+  expose ZI_PRODUCTVH             as ProductVH;
+}

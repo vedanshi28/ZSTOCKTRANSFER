@@ -1,0 +1,226 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Materialdocument'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Materialdocument'
+annotate view ZC_STK_TFR_HDR with
+{
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 
+  } ]
+  @UI.lineItem: [ {
+    position: 10 
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Materialdocument;
+  
+  @UI.identification: [ {
+    position: 20 
+  } ]
+  @UI.lineItem: [ {
+    position: 20 
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Materialdocumentyear;
+  
+  @UI.identification: [ {
+    position: 30 
+  } ]
+  @UI.lineItem: [ {
+    position: 30 
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  Company;
+  
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  Headertext;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  Postingdate;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  Documentdate;
+  
+  @EndUserText.label: 'Department'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Department'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Department'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Department;
+  
+  @EndUserText.label: 'PurchReq'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'PurchReq'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'PurchReq'
+  } ]
+  @UI.selectionField: [ {
+    position: 5 
+  } ]
+  PurchReq;
+  
+  @EndUserText.label: 'IsAccepted'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'IsAccepted'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'IsAccepted'
+  } ]
+  IsAccepted;
+  
+  @EndUserText.label: 'IsRejected'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'IsRejected'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'IsRejected'
+  } ]  
+  IsRejected;
+  
+    @EndUserText.label: 'Rejected Remark'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Rejected Remark'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'Rejected Remark'
+  } ]  
+  RejectionRemark;
+  
+  @UI.identification: [ {
+    position: 110 
+  } ]
+  @UI.lineItem: [ {
+    position: 110 
+  } ]
+  @EndUserText.label: 'Stock Transfer Created By'
+  CreatedBy;
+  
+  @UI.identification: [ {
+    position: 120 
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+  } ]
+  @EndUserText.label: 'Stock Transfer Created At'
+  CreatedAt;
+  
+    @UI.identification: [ {
+    position: 121 
+  } ]
+  @UI.lineItem: [ {
+    position: 121 
+  } ]
+  @EndUserText.label: 'Accepted By'
+  AcceptedBy;
+  
+  @UI.identification: [ {
+    position: 122 
+  } ]
+  @UI.lineItem: [ {
+    position: 122 
+  } ]
+  @EndUserText.label: 'Accepted At'
+  AcceptedAt;
+  
+     @UI.identification: [ {
+    position: 123 
+  } ]
+  @UI.lineItem: [ {
+    position: 123 
+  } ]
+  @EndUserText.label: 'Rejected By'
+  RejectedBy;
+  
+   @UI.identification: [ {
+    position: 124
+  } ]
+  @UI.lineItem: [ {
+    position: 124 
+  } ]
+  @EndUserText.label: 'Rejected At'
+  RejectedAt;
+  
+  @UI.identification: [ {
+    position: 130 
+  } ]
+  @UI.lineItem: [ {
+    position: 130 
+  } ]
+  
+  @EndUserText.label: 'LastChanged By'
+  LastChangedBy;
+  
+  @UI.identification: [ {
+    position: 140 
+  } ]
+  @UI.lineItem: [ {
+    position: 140 
+  } ]
+  
+  @EndUserText.label: 'LastChanged At'
+  LastChangedAt;
+  
+  @UI.identification: [ {
+    position: 150 
+  } ]
+  @UI.lineItem: [ {
+    position: 150 
+  } ]
+  @EndUserText.label: 'LocalLastChanged At'
+  LocalLastChangedAt;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 160 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 160 , 
+    label: '_BaseEntity'
+  } ]
+  _BaseEntity;
+}

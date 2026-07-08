@@ -1,0 +1,110 @@
+managed implementation in class ZBP_R_STK_TFR_HDR unique;
+strict ( 2 );
+
+define behavior for ZR_STK_TFR_HDR alias ZrStkTfrHdr
+persistent table ZSTK_TFR_HDR
+etag master LastChangedAt
+lock master
+authorization master( global )
+{
+  field ( mandatory : create )
+   Materialdocument,
+   Materialdocumentyear;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   Materialdocument,
+   Materialdocumentyear;
+
+
+  create;
+  update;
+  delete;
+
+  association _Lines{create;}
+
+  mapping for ZSTK_TFR_HDR corresponding
+  {
+    Materialdocument = MATERIALDOCUMENT;
+    Materialdocumentyear = MATERIALDOCUMENTYEAR;
+    Company = COMPANY;
+    Headertext = HEADERTEXT;
+    Postingdate = POSTINGDATE;
+    Documentdate = DOCUMENTDATE;
+    Department = DEPARTMENT;
+    PurchReq = PURCH_REQ;
+    IsAccepted = IS_ACCEPTED;
+    IsRejected = IS_REJECTED;
+    RejectionRemark = rejection_remark;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    AcceptedBy = accepted_by;
+    AcceptedAt = accepted_at;
+    RejectedBy = rejected_by;
+    RejectedAt = rejected_at;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}
+
+
+define behavior for ZR_STK_TFR_ITM alias ZrStkTfrItm
+persistent table ZSTK_TFR_ITM
+etag master LastChangedAt
+lock dependent by _Header
+authorization dependent by _Header
+{
+  field ( mandatory : create )
+   Materialdocument,
+   Materialdocumentyear,
+   Materialdocumentitem;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   Materialdocument,
+   Materialdocumentyear,
+   Materialdocumentitem;
+
+  update;
+  delete;
+
+  association _Header;
+
+  mapping for ZSTK_TFR_ITM corresponding
+  {
+    Materialdocument = MATERIALDOCUMENT;
+    Materialdocumentyear = MATERIALDOCUMENTYEAR;
+    Materialdocumentitem = MATERIALDOCUMENTITEM;
+    Product = PRODUCT;
+    FromLocation = FROM_LOCATION;
+    ToLocation = TO_LOCATION;
+    FromPlant = FROM_PLANT;
+    ToPlant = TO_PLANT;
+    FromBatch = FROM_BATCH;
+    ToBatch = TO_BATCH;
+    Quantity = QUANTITY;
+    Unit = UNIT;
+    ConvertedQty = CONVERTED_QTY;
+    ConvertedUnit = CONVERTED_UNIT;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

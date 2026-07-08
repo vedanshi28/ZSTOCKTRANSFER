@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Stock Transfer Report"
+  },
+  "ui5AppDetails": {
+    "appId": "stockreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_9804724081BCFBF0159A77EFDDFD03A34D328587_TM",
+    "semanticObject": "zstocktransferreport",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_9804724081BCFBF0159A77EFDDFD03A34D328587_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Stock Transfer Report",
+        "subtitle": "ZTransferReport"
+      }
+    }
+  ]
+}
